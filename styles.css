@@ -6,6 +6,7 @@
     font-family: "Figtree";
     src: url("./assets/fonts/Figtree-VariableFont_wght.ttf")
          format("truetype");
+    font-weight: 100 900;
 }
 
 body {
@@ -36,12 +37,13 @@ section {
     margin-top: 20px;
 }
 
-button {
+.badge {
     background-color: #F4D04E;
     border: none;
     padding: 8px 10px;
     border-radius: 3px;
     font-weight: 800;
+    width: 85px;
 }
 
 #published {
@@ -49,18 +51,20 @@ button {
     font-weight: 400;
 }
 
-h2 {
+h1 {
+    font-size: 25px;
     margin-top: 10px;
     margin-bottom: 15px;
 }
 
-h2:hover {
+h1:hover {
     color: #F4D04E;
 }
 
 #text {
     line-height: 1.5rem;
     font-size: 90%;
+    color: #6B6B6B;
 }
 
 footer {
@@ -78,7 +82,7 @@ footer {
 
 @media (max-width: 380px) {
     main {
-        width: 327px;
+        width: min(384px, calc(100% - 48px));
         height: 501px;
         padding: 24px;
     }
@@ -92,7 +96,7 @@ footer {
         margin-bottom: 24px;
     }
 
-    h2 {
+    h1 {
         font-size: 130%;
     }
 }
