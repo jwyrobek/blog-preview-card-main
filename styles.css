@@ -76,7 +76,7 @@ footer {
     margin-right: 10px;
 }
 
-@media (max-width: 380px) {
+@media (max-width: 383px) {
     main {
         width: min(384px, calc(100% - 48px));
         height: 501px;
